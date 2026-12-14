@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
 
   // ลิงก์สำหรับให้เธอกดส่งคำตอบกลับ (ใส่ลิงก์ LINE หรือฟอร์มที่คุณสร้างเอง)
   // ตัวอย่าง: "https://line.me/ti/p/your-line-id" หรือ Google Form URL
-  responseLink: "https://docs.google.com/spreadsheets/d/1QiYqs200WvCpn_s-LkmvbtnXJYtD8fjpPZ_-Cbp4Qgg/edit?usp=sharing,",
+  responseLink: "https://docs.google.com/spreadsheets/d/1QiYqs200WvCpn_s-LkmvbtnXJYtD8fjpPZ_-Cbp4Qgg/edit?usp=sharing",
 
   // เพลงบังเอิญพบทานตะวัน (.png) - PURPEECH [Official MV]
   youtubeVideoId: "FMuIkvsIjL0",
