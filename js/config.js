@@ -8,7 +8,7 @@ window.SITE_CONFIG = {
   herName: "Plaifon",
 
   // รหัสผ่านหน้าต้อนรับ (เป็นเพียงประตูหน้าเว็บ ไม่ใช่ระบบรักษาความปลอดภัยจริง)
-  accessCode: "170606",
+  accessCode: "111105",
 
   // ลิงก์สำหรับให้เธอกดส่งคำตอบกลับ (ใส่ลิงก์ LINE หรือฟอร์มที่คุณสร้างเอง)
   // ตัวอย่าง: "https://line.me/ti/p/your-line-id" หรือ Google Form URL
