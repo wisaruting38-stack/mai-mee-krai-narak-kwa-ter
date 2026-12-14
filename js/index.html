@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f7">
+  <meta name="description" content="เรื่องราวเล็ก ๆ ของเรา มีเพลงทานตะวัน ความทรงจำ และคำถามหนึ่งข้อที่อยากถามเธอ">
+  <title>Our Little Universe ♡</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="page-sparkles" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
+
+  <!-- Welcome / password gate -->
+  <section class="gate" id="gate" aria-labelledby="gateTitle">
+    <div class="gate-card">
+      <div class="gate-mascots" aria-hidden="true">
+        <svg class="mascot mascot-puppy"><use href="assets/mascots.svg#puppy"></use></svg>
+        <svg class="mascot mascot-bunny"><use href="assets/mascots.svg#bunny"></use></svg>
+        <svg class="mascot mascot-bear"><use href="assets/mascots.svg#bear"></use></svg>
+      </div>
+      <span class="eyebrow">a tiny place made for you</span>
+      <h1 id="gateTitle">มีโลกใบเล็ก ๆ<br><span>อยากชวนเธอเข้ามาดู ♡</span></h1>
+      <p class="gate-copy">ข้างในมีเรื่องราว รูปถ่าย เพลงที่เธอชอบ<br>และคำถามหนึ่งข้อที่เราอยากถามเธอ</p>
+      <form id="gateForm" class="gate-form">
+        <label class="sr-only" for="accessCode">รหัสผ่าน</label>
+        <input id="accessCode" type="password" placeholder="ใส่รหัสลับของเรา" autocomplete="off" required>
+        <button class="button button-primary" type="submit">เปิดประตูหัวใจ <span>♡</span></button>
+      </form>
+      <p class="gate-error" id="gateError" role="status" aria-live="polite"></p>
+      <div class="gate-footnote">made with a little courage & lots of love</div>
+      <span class="sticker sticker-star" aria-hidden="true">✦</span>
+      <span class="sticker sticker-heart" aria-hidden="true">♡</span>
+    </div>
+  </section>
+
+  <!-- Main site -->
+  <div id="site" class="site is-hidden">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="กลับไปหน้าแรก">
+        <span class="brand-mark">♡</span><span>our little universe</span>
+      </a>
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <a href="#story">เรื่องของเรา</a>
+        <a href="#song">เพลงของเธอ</a>
+        <a href="#letters">จดหมาย</a>
+        <a href="#question" class="nav-highlight">คำถามสำคัญ</a>
+      </nav>
+      <button class="round-button" id="themeToggle" type="button" aria-label="สลับโหมดกลางคืน" title="สลับโหมดกลางคืน">☾</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero section-wrap" id="home">
+        <div class="hero-deco hero-deco-left" aria-hidden="true">✿</div>
+        <div class="hero-deco hero-deco-right" aria-hidden="true">♡</div>
+        <div class="hero-copy-block">
+          <div class="hero-kicker"><span class="tiny-heart">♡</span> a story that is still being written <span class="tiny-heart">♡</span></div>
+          <h1>ถึง <span class="hero-her-name" data-her-name>คนพิเศษ</span> คนเก่ง<br><span>คนที่เราอยากเลือกอีกครั้ง</span></h1>
+          <p class="hero-description">เราไม่ได้ทำเว็บนี้เก่งอะไรหรอก แค่อยากหาวิธีบอกความรู้สึก<br class="desktop-only"> ที่ธรรมดาเกินกว่าจะพูดออกมา ให้พิเศษขึ้นอีกนิด</p>
+          <a class="button button-primary" href="#story">ค่อย ๆ ดูเรื่องราวของเรากัน <span>↓</span></a>
+          <div class="hero-note">เลื่อนลงไปเรื่อย ๆ นะ มีอะไรซ่อนอยู่ด้วยล่ะ <span>૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</span></div>
+        </div>
+        <div class="hero-stage" aria-label="ตัวการ์ตูนเพื่อนตัวน้อย">
+          <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="sun-disc"><span>☀</span></div>
+          <svg class="mascot hero-puppy" role="img" aria-label="ลูกหมู่น้อยหูยาว"><use href="assets/mascots.svg#puppy"></use></svg>
+          <svg class="mascot hero-bunny" role="img" aria-label="กระต่ายน้อย"><use href="assets/mascots.svg#bunny"></use></svg>
+          <svg class="mascot hero-bear" role="img" aria-label="หมีน้อย"><use href="assets/mascots.svg#bear"></use></svg>
+          <svg class="mascot hero-kitty" role="img" aria-label="แมวน้อย"><use href="assets/mascots.svg#kitty"></use></svg>
+          <span class="stage-flower flower-a">✿</span><span class="stage-flower flower-b">✿</span>
+          <span class="stage-star star-a">✦</span><span class="stage-star star-b">✧</span>
+          <div class="stage-caption">our tiny happy place ♡</div>
+        </div>
+        <div class="scroll-cue" aria-hidden="true"><span></span>SCROLL TO EXPLORE</div>
+      </section>
+
+      <!-- Short intro -->
+      <section class="intro-band">
+        <div class="intro-inner">
+          <svg class="mascot intro-bunny" aria-hidden="true"><use href="assets/mascots.svg#bunny"></use></svg>
+          <p>บางเรื่องราวอาจไม่ได้เป็นไปตามแผนที่วางไว้<br><strong>แต่ถ้าเรายังอยากเขียนต่อ เราก็อยากลองอีกครั้ง</strong></p>
+          <svg class="mascot intro-kitty" aria-hidden="true"><use href="assets/mascots.svg#kitty"></use></svg>
+        </div>
+      </section>
+
+      <!-- Story timeline -->
+      <section class="section-wrap section-padding" id="story">
+        <div class="section-heading reveal">
+          <span class="eyebrow">chapter 01 · our memories</span>
+          <h2>เรื่องราวเล็ก ๆ <span>ที่เราเก็บไว้</span></h2>
+          <p>มันอาจเป็นวันธรรมดาของใครหลายคน แต่สำหรับเรา แต่ละช่วงเวลามีความหมายเสมอ</p>
+        </div>
+        <div class="timeline" id="memoryTimeline">
+          <article class="memory-item reveal" data-memory="gift">
+            <div class="timeline-marker"><span>01</span></div>
+            <button class="memory-photo photo-tilt-left" type="button" data-photo="assets/photos/first-gift.webp" data-title="ของขวัญชิ้นแรก" data-description="ของขวัญชิ้นแรกที่เราเลือกซื้อให้เธอ ตอนเลือกก็แอบคิดอยู่ว่าเธอจะชอบไหมนะ เป็นของชิ้นเล็ก ๆ ที่เราจำได้ดีเลย ♡">
+              <img src="assets/photos/first-gift.webp" alt="ของขวัญชิ้นแรกที่ซื้อให้เธอ" loading="lazy"><span class="photo-label">a little gift ♡</span><span class="photo-zoom">＋</span>
+            </button>
+            <div class="memory-text"><span class="memory-date">THE FIRST LITTLE THING</span><h3>ของขวัญชิ้นแรก 🎁</h3><p>ของขวัญชิ้นแรกที่เราเลือกให้เธอ อาจไม่ได้ใหญ่โตอะไร แต่ตอนเลือกซื้อ เราก็แอบตื่นเต้นว่าเธอจะชอบหรือเปล่า</p><span class="memory-doodle">૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</span></div>
+          </article>
+          <article class="memory-item reverse reveal" data-memory="sunset">
+            <div class="timeline-marker"><span>02</span></div>
+            <button class="memory-photo photo-tilt-right" type="button" data-photo="assets/photos/sunset-together.webp" data-title="วันที่เราไปเที่ยวด้วยกัน" data-description="ภาพพระอาทิตย์กำลังจะลับขอบฟ้า กับช่วงเวลาที่ได้นั่งอยู่ตรงนั้นด้วยกัน เป็นหนึ่งในภาพที่ทำให้เรายิ้มได้ทุกครั้งที่กลับมาดู">
+              <img src="assets/photos/sunset-together.webp" alt="วันที่ไปเที่ยวและนั่งชมพระอาทิตย์ตกด้วยกัน" loading="lazy"><span class="photo-label">golden hour</span><span class="photo-zoom">＋</span>
+            </button>
+            <div class="memory-text"><span class="memory-date">A GOLDEN AFTERNOON</span><h3>วันที่เราไปเที่ยวด้วยกัน 🌅</h3><p>ตอนพระอาทิตย์ค่อย ๆ ลับขอบฟ้า เราได้นั่งอยู่ตรงนั้นด้วยกัน บรรยากาศวันนั้นยังเป็นภาพที่เราอยากเก็บไว้เสมอ</p><span class="memory-doodle">sunset & us ☼</span></div>
+          </article>
+          <article class="memory-item reveal" data-memory="dinner">
+            <div class="timeline-marker"><span>03</span></div>
+            <button class="memory-photo photo-tilt-right" type="button" data-photo="assets/photos/dinner-date.webp" data-title="มื้ออาหารของเรา" data-description="มื้ออาหารที่อาจจะดูธรรมดา แต่การได้นั่งกินข้าวและใช้เวลาด้วยกัน ทำให้วันนั้นกลายเป็นความทรงจำที่น่ารักขึ้นมา">
+              <img src="assets/photos/dinner-date.webp" alt="อาหารมื้อที่ไปทานด้วยกัน" loading="lazy"><span class="photo-label">little dinner date</span><span class="photo-zoom">＋</span>
+            </button>
+            <div class="memory-text"><span class="memory-date">A TABLE FOR TWO</span><h3>มื้ออร่อยกับคนที่ชอบ 🍣</h3><p>บางทีความสุขก็เป็นแค่การได้นั่งกินของอร่อย คุยเรื่องเล็ก ๆ และมีเธอนั่งอยู่ตรงข้าม</p><span class="memory-doodle">nom nom ♡</span></div>
+          </article>
+          <article class="memory-item reverse reveal" data-memory="movie">
+            <div class="timeline-marker"><span>04</span></div>
+            <button class="memory-photo photo-tilt-left" type="button" data-photo="assets/photos/movie-date.webp" data-title="Movie date ของเรา" data-description="ตั๋วหนังสองใบที่เก็บภาพวันนั้นไว้ บางทีสิ่งที่จำได้ไม่ใช่แค่หนังเรื่องอะไร แต่คือการได้ไปดูด้วยกัน">
+              <img src="assets/photos/movie-date.webp" alt="ตั๋วหนังสองใบจากวันที่ไปดูหนังด้วยกัน" loading="lazy"><span class="photo-label">movie date</span><span class="photo-zoom">＋</span>
+            </button>
+            <div class="memory-text"><span class="memory-date">TWO TICKETS, ONE MEMORY</span><h3>วันที่เราไปดูหนัง 🎬</h3><p>ตั๋วหนังสองใบกับหนังหนึ่งเรื่อง แต่สิ่งที่เราอยากจำคือวันที่ได้ใช้เวลาด้วยกันแบบนั้น</p><span class="memory-doodle">popcorn time!</span></div>
+          </article>
+          <article class="memory-item reveal" data-memory="loykrathong">
+            <div class="timeline-marker"><span>05</span></div>
+            <button class="memory-photo photo-tilt-right" type="button" data-photo="assets/photos/loy-krathong.webp" data-title="ลอยกระทงด้วยกัน" data-description="วันลอยกระทงปีนี้ ดีใจที่เราได้กลับมาใช้เวลาด้วยกันอีกครั้ง ถึงวันนี้อะไร ๆ จะยังไม่เหมือนเดิม แต่ช่วงเวลานั้นมีความหมายกับเรามากจริง ๆ">
+              <img src="assets/photos/loy-krathong.webp" alt="กระทงที่ไปลอยด้วยกันในวันลอยกระทงปี 2026" loading="lazy"><span class="photo-label">loy krathong 2026</span><span class="photo-zoom">＋</span>
+            </button>
+            <div class="memory-text"><span class="memory-date">A NIGHT TO REMEMBER · 2026</span><h3>คืนลอยกระทงของเรา 🪷</h3><p>ปีนี้เราได้กลับมาใช้เวลาด้วยกันอีกครั้ง ขอบคุณสำหรับคืนนั้นนะ เป็นความทรงจำที่เราอยากเก็บไว้อย่างดี</p><span class="memory-doodle">wish upon a candle ✨</span></div>
+          </article>
+          <article class="memory-item reverse final-memory reveal" data-memory="her">
+            <div class="timeline-marker"><span>06</span></div>
+            <button class="memory-photo portrait-photo photo-tilt-left" type="button" data-photo="assets/photos/her-portrait.webp" data-title="รูปของเธอ" data-description="ขอแอบเก็บรูปนี้ไว้เป็นหน้าสุดท้ายของอัลบั้ม เพราะคนที่ทำให้เรื่องราวทั้งหมดนี้มีความหมาย ก็คือเธอนั่นแหละ ♡">
+              <img src="assets/photos/her-portrait.webp" alt="รูปถ่ายของเธอ" loading="lazy"><span class="photo-label">my favourite person ♡</span><span class="photo-zoom">＋</span>
+            </button>
+            <div class="memory-text"><span class="memory-date">THE PERSON IN THIS STORY</span><h3>แล้วก็... เธอเอง 🐰</h3><p>รูปนี้ขอเก็บไว้ท้ายอัลบั้ม เพราะคนที่ทำให้ความทรงจำทั้งหมดนี้พิเศษขึ้นมา ก็คือเธอคนนี้แหละ</p><span class="memory-doodle">you are lovely ♡</span></div>
+          </article>
+        </div>
+        <div class="memory-end-note reveal"><svg class="mascot small-bear" aria-hidden="true"><use href="assets/mascots.svg#bear"></use></svg><p>ขอบคุณที่เป็นส่วนหนึ่งของความทรงจำเหล่านี้นะ<br><strong>และเราหวังว่าจะมีรูปใหม่ ๆ ให้เราเก็บเพิ่มด้วยกันอีก</strong></p></div>
+      </section>
+
+      <!-- Song feature -->
+      <section class="song-section section-padding" id="song">
+        <div class="section-wrap">
+          <div class="section-heading reveal">
+            <span class="eyebrow">chapter 02 · our song</span>
+            <h2>เพลงแรกที่เราอยาก <span>จำไปด้วยกัน</span></h2>
+            <p>เราไม่ได้เลือกเพลงนี้มาแบบสุ่ม ๆ เพราะเรารู้ว่าเพลงนี้เป็นเพลงโปรดของเธอ</p>
+          </div>
+          <div class="song-card reveal">
+            <div class="song-art-wrap">
+              <div class="song-art">
+                <div class="sunflower-illustration" aria-hidden="true"><span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span><span class="petal p4"></span><span class="petal p5"></span><span class="petal p6"></span><span class="petal p7"></span><span class="petal p8"></span><span class="flower-center">☺</span><span class="flower-leaf"></span></div>
+                <span class="song-art-title">a song for you</span><span class="song-art-subtitle">sunflower memories</span>
+              </div>
+              <svg class="mascot song-bunny" aria-hidden="true"><use href="assets/mascots.svg#bunny"></use></svg>
+            </div>
+            <div class="song-details">
+              <span class="song-label"><span class="equalizer"><i></i><i></i><i></i></span> OUR FIRST SONG</span>
+              <h3>บังเอิญพบทานตะวัน (.png)</h3>
+              <p class="song-artist">PURPEECH</p>
+              <p class="song-message">เพลงแรกที่เราได้รู้จักในมุมที่เธอชอบ และเป็นเพลงที่เราอยากเปิดให้เธอฟังอีกครั้งในวันที่เราอยากขอเริ่มต้นใหม่ 🌻</p>
+              <div class="song-actions">
+                <button class="button button-primary" id="playSong" type="button">▶ เปิดเพลงของเธอ</button>
+                <a class="button button-outline" href="https://www.youtube.com/watch?v=FMuIkvsIjL0" target="_blank" rel="noopener noreferrer">เปิดใน YouTube ↗</a>
+              </div>
+              <div class="youtube-player is-hidden" id="youtubePlayer" aria-label="เครื่องเล่นเพลงจาก YouTube">
+                <iframe id="songFrame" title="บังเอิญพบทานตะวัน (.png) - PURPEECH Official MV" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <p class="song-footnote">กดเล่นเมื่อพร้อมนะ เพลงจะเปิดจาก YouTube Official ♡</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cute interaction hub -->
+      <section class="play-section section-wrap section-padding" id="little-things">
+        <div class="section-heading reveal">
+          <span class="eyebrow">chapter 03 · little things</span>
+          <h2>แวะเล่นอะไร <span>น่ารัก ๆ กันก่อน</span></h2>
+          <p>มีของเล็ก ๆ ที่เราเตรียมไว้ให้เธอด้วยนะ ♡</p>
+        </div>
+        <div class="play-grid">
+          <article class="play-card daily-card reveal">
+            <div class="play-card-top"><span class="play-icon">💌</span><span class="card-tag">a note for today</span></div>
+            <h3>สุ่มข้อความถึงเธอ</h3><p>บางทีเราอาจไม่รู้ว่าเธอกำลังเจออะไรอยู่ แต่อยากให้มีข้อความดี ๆ ส่งถึงเธอบ้าง</p>
+            <div class="daily-message" id="dailyMessage" aria-live="polite">กดปุ่มสิ มีข้อความรอเธออยู่นะ ♡</div>
+            <button class="button button-soft" id="randomMessage" type="button">สุ่มข้อความให้หน่อย ✨</button>
+            <svg class="mascot card-mascot card-bear" aria-hidden="true"><use href="assets/mascots.svg#bear"></use></svg>
+          </article>
+          <article class="play-card date-card reveal">
+            <div class="play-card-top"><span class="play-icon">🎀</span><span class="card-tag">maybe our next date</span></div>
+            <h3>สุ่มไอเดียเดตครั้งหน้า</h3><p>ถ้าเราได้ไปเที่ยวด้วยกันอีก อยากลองทำอะไรใหม่ ๆ กับเธอดู</p>
+            <div class="daily-message date-message" id="dateIdea" aria-live="polite">มาดูกันว่าจะได้ไอเดียอะไร ♡</div>
+            <button class="button button-soft" id="randomDate" type="button">สุ่มเดตของเรา 🎡</button>
+            <svg class="mascot card-mascot card-puppy" aria-hidden="true"><use href="assets/mascots.svg#puppy"></use></svg>
+          </article>
+          <article class="play-card secret-card reveal">
+            <div class="play-card-top"><span class="play-icon">🌷</span><span class="card-tag">a tiny secret garden</span></div>
+            <h3>ตามหาหัวใจ 5 ดวง</h3><p>มีหัวใจแอบซ่อนอยู่ในสวนนี้ ลองกดเก็บให้ครบแล้วดูว่าจะเจออะไร</p>
+            <div class="heart-hunt" id="heartHunt">
+              <button type="button" class="hidden-heart" aria-label="หัวใจที่ซ่อนอยู่ ดวงที่ 1">♡</button>
+              <button type="button" class="hidden-heart" aria-label="หัวใจที่ซ่อนอยู่ ดวงที่ 2">♡</button>
+              <button type="button" class="hidden-heart" aria-label="หัวใจที่ซ่อนอยู่ ดวงที่ 3">♡</button>
+              <button type="button" class="hidden-heart" aria-label="หัวใจที่ซ่อนอยู่ ดวงที่ 4">♡</button>
+              <button type="button" class="hidden-heart" aria-label="หัวใจที่ซ่อนอยู่ ดวงที่ 5">♡</button>
+            </div>
+            <div class="hunt-status" id="huntStatus" aria-live="polite">เจอแล้ว 0 / 5 ดวง</div>
+            <svg class="mascot card-mascot card-bunny" aria-hidden="true"><use href="assets/mascots.svg#bunny"></use></svg>
+          </article>
+        </div>
+      </section>
+
+      <!-- Letter -->
+      <section class="letter-section section-padding" id="letters">
+        <div class="section-wrap">
+          <div class="section-heading reveal">
+            <span class="eyebrow">chapter 04 · from my heart</span>
+            <h2>มีบางอย่าง <span>อยากบอกเธอ</span></h2>
+            <p>จดหมายฉบับนี้เราอยากให้เธอค่อย ๆ อ่าน ในเวลาที่เธอพร้อม</p>
+          </div>
+          <div class="letter-layout reveal">
+            <div class="letter-character"><svg class="mascot letter-bunny" aria-hidden="true"><use href="assets/mascots.svg#bunny"></use></svg><span>open me ♡</span><span class="letter-sparkle">✦</span></div>
+            <button class="letter-envelope" id="openLetter" type="button" aria-label="เปิดจดหมายถึงเธอ">
+              <span class="envelope-flap"></span><span class="envelope-heart">♡</span><span class="envelope-label">a letter for you</span>
+              <span class="envelope-hint">กดเพื่อเปิดอ่าน</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promise section -->
+      <section class="promise-section section-padding">
+        <div class="section-wrap promise-wrap reveal">
+          <div class="promise-heading"><span class="eyebrow">not just words</span><h2>ถ้าได้เริ่มต้นใหม่<br><span>เราอยากทำให้ดีกว่าเดิม</span></h2><p>เราไม่อยากสัญญาอะไรที่ยิ่งใหญ่เกินจริง แต่อยากเริ่มจากเรื่องเล็ก ๆ ที่ทำได้ในทุกวัน</p></div>
+          <div class="promise-list">
+            <div class="promise-item"><span>♡</span><p><strong>ตั้งใจฟังกันมากขึ้น</strong><small>ให้พื้นที่กับความรู้สึกของกันและกัน</small></p></div>
+            <div class="promise-item"><span>♡</span><p><strong>พูดกันตรง ๆ ด้วยความเข้าใจ</strong><small>ไม่ปล่อยให้เรื่องเล็ก ๆ กลายเป็นระยะห่าง</small></p></div>
+            <div class="promise-item"><span>♡</span><p><strong>ค่อย ๆ เรียนรู้กันอีกครั้ง</strong><small>ไม่เร่ง ไม่กดดัน และไม่คาดหวังให้ทุกอย่างสมบูรณ์แบบ</small></p></div>
+            <div class="promise-item"><span>♡</span><p><strong>ดูแลความสัมพันธ์ด้วยการกระทำ</strong><small>ให้สิ่งที่พูดไว้ค่อย ๆ เห็นได้จากสิ่งที่ทำ</small></p></div>
+          </div>
+          <svg class="mascot promise-bear" aria-hidden="true"><use href="assets/mascots.svg#bear"></use></svg>
+        </div>
+      </section>
+
+      <!-- Main proposal / CTA -->
+      <section class="proposal-section section-padding" id="question">
+        <div class="section-wrap">
+          <div class="proposal-card reveal">
+            <div class="proposal-decor decor-top-left">✿</div><div class="proposal-decor decor-top-right">♡</div><div class="proposal-decor decor-bottom-left">✦</div>
+            <div class="proposal-mascots" aria-hidden="true">
+              <svg class="mascot proposal-puppy"><use href="assets/mascots.svg#puppy"></use></svg>
+              <svg class="mascot proposal-bunny"><use href="assets/mascots.svg#bunny"></use></svg>
+              <svg class="mascot proposal-kitty"><use href="assets/mascots.svg#kitty"></use></svg>
+            </div>
+            <span class="eyebrow">the most important question</span>
+            <div class="proposal-heart" aria-hidden="true">♡</div>
+            <h2>เธอจะกลับมา<br><span>เป็นแฟนกับเราอีกครั้งไหม?</span></h2>
+            <p class="proposal-copy">เราไม่ได้อยากย้อนกลับไปให้ทุกอย่างเหมือนเดิมทั้งหมด<br>แต่อยากเริ่มต้นบทใหม่กับเธอ โดยตั้งใจดูแลกันให้ดีกว่าเดิม</p>
+            <p class="proposal-gentle">ไม่ต้องรีบตอบนะ เราอยากให้เธอตอบจากความรู้สึกจริง ๆ<br>ไม่ว่าเธอจะรู้สึกยังไง เราก็อยากเคารพคำตอบของเธอเสมอ ♡</p>
+            <div class="answer-options" id="answerOptions">
+              <button class="answer-button answer-yes" type="button" data-answer="yes"><span>💗</span> ตกลงนะ เป็นแฟนกันอีกครั้ง</button>
+              <button class="answer-button answer-talk" type="button" data-answer="talk"><span>🌷</span> ขอค่อย ๆ คุยกันก่อนนะ</button>
+              <button class="answer-button answer-think" type="button" data-answer="think"><span>🫧</span> ขอเวลาคิดอีกหน่อยนะ</button>
+            </div>
+            <div class="answer-feedback" id="answerFeedback" aria-live="polite"></div>
+            <div class="reply-area">
+              <label for="replyText">หรืออยากเขียนอะไรถึงเราไว้ตรงนี้ก็ได้นะ</label>
+              <textarea id="replyText" rows="3" placeholder="พิมพ์ข้อความถึงเราได้เลย..."></textarea>
+              <button class="button button-outline button-small" id="copyReply" type="button">คัดลอกข้อความนี้</button>
+              <p class="reply-note">ข้อความจะไม่ถูกส่งออกไปเอง สามารถคัดลอกแล้วส่งให้เราได้เลย</p>
+            </div>
+            <div class="proposal-signoff">from someone who still wants to choose you ♡</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-mascots" aria-hidden="true">
+        <svg class="mascot"><use href="assets/mascots.svg#puppy"></use></svg>
+        <svg class="mascot"><use href="assets/mascots.svg#bunny"></use></svg>
+        <svg class="mascot"><use href="assets/mascots.svg#bear"></use></svg>
+        <svg class="mascot"><use href="assets/mascots.svg#kitty"></use></svg>
+      </div>
+      <p>ไม่รู้ว่าบทต่อไปจะเป็นยังไง แต่เราอยากลองเขียนมันไปกับเธอ ♡</p>
+      <span>our little universe · made with love & a sunflower 🌻</span>
+      <button class="back-to-top" id="backToTop" type="button">กลับขึ้นไปข้างบน ↑</button>
+    </footer>
+  </div>
+
+  <!-- Modal for memories and letters -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="ปิดหน้าต่าง" data-close-modal>×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
